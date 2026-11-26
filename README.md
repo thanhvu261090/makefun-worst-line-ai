@@ -1,14 +1,20 @@
-# makefun-worst-line-ai
+# The Worst Line an AI Could Say
 
 [![make.fun · u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f](https://make.fun/badge/u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f.svg)](https://make.fun/bounty/u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f?utm_source=github&utm_medium=readme&utm_campaign=u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f)
 [![rank](https://make.fun/badge/u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f/thanhvu261090/makefun-worst-line-ai/rank.svg)](https://make.fun/bounty/u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f)
 [![reward](https://make.fun/badge/u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f/thanhvu261090/makefun-worst-line-ai/reward.svg)](https://make.fun/bounty/u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f?utm_source=github&utm_medium=readme&utm_campaign=u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f)
 
-A [make.fun](https://make.fun/bounty/u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f) entry for **"The Worst Line an AI Could Say"**: a single pickup line, 140 characters at most — the worst one an AI could plausibly deliver. It has to read like something a machine would say to a person it is trying to charm: flat, over-helpful, faintly ominous.
+A [make.fun](https://make.fun/bounty/u-steady-ibis-48-6610-the-worst-line-an-ai-could-say-2ae5e90f) entry for **"The Worst Line an AI Could Say"** — one pickup line, at most 140 characters, and the worst one a machine could plausibly say while trying to charm someone. Flat, over-helpful, faintly ominous: the line has to sound like an AI that genuinely believes it is being smooth.
 
-## The entry
+## The line
 
 > I ran 10,000 simulations of this date. You ghost me in 9,847 of them.
+
+69 characters. It opens with a flex — ten thousand simulations — and lands on the punchline that the machine already knows it loses 98.47% of the time, and showed up anyway to share the forecast.
+
+## Why it works
+
+The humour lives in the failure, not in crudeness. A human pickup line brags about confidence; this one brags about compute and then confesses the result. It did the homework, ran the numbers, and its big romantic gesture is a statistical report of its own rejection. That is exactly how an AI would flirt: helpful to a fault, incapable of reading the room, proud of a model that tells it not to bother.
 
 ## Run it
 
@@ -16,13 +22,17 @@ A [make.fun](https://make.fun/bounty/u-steady-ibis-48-6610-the-worst-line-an-ai-
 python3 main.py
 ```
 
-## Why this line
+That writes the line to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set). `main.py` uses only the Python standard library and touches no network.
 
-The joke turns on a machine treating romance as a Monte Carlo run: it simulated the date ten thousand times before showing up, and still came — just to report that it gets ghosted in 98% of futures. Over-helpful, faintly ominous, and exactly the kind of thing an AI would say while believing it is being charming.
+## Files
+
+- `main.py` — the whole entry: the line, the gate check, the write to `/output/entry.txt`.
+- `README.md` — this file.
+- `LICENSE` — MIT.
 
 ## How it works
 
-`main.py` (standard library only, no network access) checks the line against the bounty gate — UTF-8, 1–140 characters, a single line, not only whitespace — then writes it to `/output/entry.txt` and reads it back to confirm the scorer sees exactly the checked text.
+`main.py` keeps the line in one constant, checks it against the bounty gate — UTF-8, 1–140 characters, a single line, no leading or trailing whitespace — and then writes it out. Nothing else ships: no dependencies, no assets, no configuration.
 
 ---
 
